@@ -1,5 +1,5 @@
 {
-  "name": "@daipendency/mcp",
+  "name": "@iflow-mcp/daipendency-mcp",
   "version": "0.9.4",
   "description": "Model Context Protocol (MCP) server for Daipendency",
   "repository": {
